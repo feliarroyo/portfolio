@@ -148,6 +148,50 @@ export const PORTFOLIO_PROJECTS: ProjectItem[] = [
         }
     },
     {
+        slug: "palabrotas",
+        title: {
+            en: "Palabrotas"
+        },
+        blurb: {
+            en: "PvP word-building puzzle game for Windows and Android",
+            es: "Juego de armar palabras jugador contra jugador para Windows y Android"
+        },
+        description: {
+            en: [
+                "Palabrotas is a PvP word-building puzzle game for 2-6 players. It takes the gameplay of classics like Scrabble and mixes it with a frantic real-time dynamic similar to puzzle games like Puyo Puyo.",
+                "Choose from 10 different characters, and play in 5 different modes with friends. Alternatively, play solo against the AI in Arcade mode, or beat your score in three additional single-player modes. The game was developed in Godot and Claude, and has support for Windows and Android."
+            ],
+            es: [
+                "Palabrotas es un juego de armar palabras PvP local con soporte de 2 a 6 jugadores. Toma la jugabilidad de clásicos como el Scrabble y los mezcla con una dinámica frenética en tiempo real similar a juegos de púzles como Puyo Puyo.",
+                "Elige entre 10 distintos personajes, y juega en 5 diferentes modos con amigos. Alternativamente, juega en solitario contra la IA en el modo Arcade, o supera tu puntaje en tres modos adicionales de un solo jugador. El juego fue desarrollado en Godot y Claude, y cuenta con soporte para Windows y Android."
+            ]
+        },
+        techStack: ["godot", "claude"],
+        links: [
+            {
+                label: {
+                    en: "Game Download",
+                    es: "Descargar juego"
+                },
+                url: "https://drive.google.com/drive/folders/1LwJWcYqeilsb1rYDyI_0EdnsBN2q0Htk?usp=sharing"
+            }
+        ],
+        iconUrl: "/images/projects/palabrotas/logo.webp",
+        logoUrl: "/images/projects/palabrotas/logo.webp",
+        mediaUrls: [
+            "/images/projects/palabrotas/image1.webp",
+            "/images/projects/palabrotas/image2.webp",
+            "/images/projects/palabrotas/image3.webp",
+            "/images/projects/palabrotas/image4.webp",
+            "/images/projects/palabrotas/image5.webp",
+            "/images/projects/palabrotas/image6.webp",
+        ],
+        theme: {
+            headerBgClass: "bg-orange-200 dark:bg-orange-900",
+            contentBgClass: "bg-orange-50 dark:bg-orange-950"
+        }
+    },
+    {
         slug: "mhgame",
         title: {
             en: "MHGame"
