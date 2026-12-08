@@ -21,6 +21,8 @@ const techColorMap: Record<string, string> = {
   'docker': 'bg-blue-700 text-white',
   'render': 'bg-purple-400 text-black',
   'neon': 'bg-emerald-400 text-black',
+  'godot': 'bg-blue-500 text-white',
+  'claude': 'bg-orange-700 text-white',
 
   // Fallback style for undefined technologies
   default: 'bg-gray-200 text-gray-800 border-gray-400', 
